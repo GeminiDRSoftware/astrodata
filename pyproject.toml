@@ -42,6 +42,9 @@ pre-commit = "^4.0.0"
 xenon = "^0.9.1"
 tomlkit = "^0.13.0"
 
+pyyaml = "<=6.0.3"   # tmp because 6.0.4 is not in conda-forge yet.
+hypothesis = "<=6.170.32" # tmp because 6.170.33 is not in conda-forge yet.
+
 [tool.poetry.group.docs]
 
 [tool.poetry.group.docs.dependencies]
