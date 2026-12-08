@@ -5,7 +5,7 @@
 [pypi link]: https://pypi.org/project/astrodata
 [citation link]: https://github.com/GeminiDRSoftware/astrodata/blob/main/CITATION.md
 [DRAGONS citation]: https://zenodo.org/records/10841622
-[zenodo DOI link]: https://doi.org/10.5281/zenodo.14804282
+[zenodo DOI link]: https://doi.org/10.5281/zenodo.24958864
 [pyopensci review link]: https://github.com/pyOpenSci/software-review/issues/181
 
 [coverage badge]: https://geminidrsoftware.github.io/astrodata/badges/coverage.svg
@@ -14,9 +14,9 @@
 [pypi package version badge]: https://img.shields.io/pypi/v/astrodata
 [source test status badge]: https://github.com/GeminiDRSoftware/astrodata/actions/workflows/source_tests.yml/badge.svg
 [build test status badge]: https://github.com/GeminiDRSoftware/astrodata/actions/workflows/build_tests.yml/badge.svg
-[zenodo DOI badge]: https://img.shields.io/badge/DOI-10.5281%2Fzenodo.14804282-blue.svg
+[zenodo DOI badge]: https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24958864-blue.svg
 [pyopensci peer review badge]: https://pyopensci.org/badges/peer-reviewed.svg
-
+10.5281/zenodo.24958864
 <p align="center">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GeminiDRSoftware/astrodata/main/docs/static/logo_dark.svg">
   <img
